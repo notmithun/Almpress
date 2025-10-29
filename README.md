@@ -14,6 +14,10 @@ Almpress is an AI website which does both image and text generation
 
 To run this project, you will need a .env file with a HuggingFace API key, it is free and can got at https://huggingface.co/
 
+## HuggingFace Models used
+- [Deepseek v3.1](https://huggingface.co/deepseek-ai/DeepSeek-V3.1) by Deepseek AI
+- [Stable Diffusion 3 Medium](https://huggingface.co/stabilityai/stable-diffusion-3-medium) by StabilityAI
+
 
 ## License
 
